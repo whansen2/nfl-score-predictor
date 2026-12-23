@@ -42,8 +42,8 @@ qb_tiers:
   replacement_level: -2  # Backups or struggling QBs, minimal impact
 
 team_qbs:
-  Arizona Cardinals: ["Kedon Slovis", "replacement_level"]
-  Atlanta Falcons: ["Andy Dalton", "replacement_level"]
+  Arizona Cardinals: ["Carson Beck", "replacement_level"]
+  Atlanta Falcons: ["Daniel Jones", "below_average"]
   Baltimore Ravens: ["Jacoby Brissett", "replacement_level"]
   Buffalo Bills: ["Josh Allen", "elite"]
   Carolina Panthers: ["Bryce Young", "average"]
@@ -67,7 +67,7 @@ team_qbs:
   New Orleans Saints: ["Spencer Rattler", "replacement_level"]
   New York Giants: ["J.J. McCarthy", "below_average"]
   New York Jets: ["Geno Smith", "replacement_level"]
-  Philadelphia Eagles: ["Joe Milton III", "replacement_level"]
+  Philadelphia Eagles: ["Tanner McKee", "replacement_level"]
   Pittsburgh Steelers: ["Mason Rudolph", "below_average"]
   San Francisco 49ers: ["Brock Purdy", "elite"]
   Seattle Seahawks: ["Sam Darnold", "above_average"]
